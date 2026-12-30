@@ -1,0 +1,30 @@
+{
+  "sync_words": ["0x247", "0x5B8", "0xA47", "0xDB8"],
+  "word_size_bits": 12,
+  "parameters": {
+    "Altitude_ft": {
+      "word_index": 1,
+      "scale": 10.0,
+      "offset": -1000.0,
+      "min_valid": -1000,
+      "max_valid": 45000,
+      "unit": "ft"
+    },
+    "Airspeed_kts": {
+      "word_index": 2,
+      "scale": 0.25,
+      "offset": 0.0,
+      "min_valid": 0,
+      "max_valid": 500,
+      "unit": "kts"
+    },
+    "Pitch_deg": {
+      "word_index": 3,
+      "scale": 0.1,
+      "offset": -90.0,
+      "min_valid": -45,
+      "max_valid": 45,
+      "unit": "deg"
+    }
+  }
+}
